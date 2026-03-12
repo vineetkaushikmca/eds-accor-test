@@ -5,23 +5,25 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  padding: 64px 24px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
-}
-
-.hero picture {
+.hero > div:first-child {
   position: absolute;
   z-index: -1;
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+}
+
+.hero > div:first-child picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .hero img {
@@ -30,8 +32,48 @@
   height: 100%;
 }
 
+.hero > div:last-child {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1,
+.hero h2,
+.hero h3,
+.hero p {
+  color: var(--background-color);
+  text-shadow: 0 1px 4px rgb(0 0 0 / 40%);
+}
+
+/* Kicker text - first paragraph before the heading */
+.hero > div:last-child > div > p:first-child {
+  font-size: var(--body-font-size-xs, 14px);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: var(--heading-font-size-xxl, 48px);
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* Description text - paragraph after the heading */
+.hero > div:last-child > div > p:last-child {
+  font-style: italic;
+  font-size: var(--body-font-size-m, 18px);
+  line-height: 1.5;
+}
+
 @media (width >= 900px) {
   .hero {
-    padding: 40px 32px;
+    padding: 80px 32px;
+    min-height: 480px;
+  }
+
+  .hero h1 {
+    font-size: var(--heading-font-size-xxxl, 60px);
   }
 }
