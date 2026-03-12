@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-offers",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-03-12T14:51:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://all.accor.com/a/en/deals-corner.html",
+    "originPage": "Deals and promotions landing page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "offer-cards",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + description + link",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "deals and offers listing pages",
+      "promotional card grids",
+      "offer showcases with images and descriptions"
+    ],
+    "notSuitableFor": [
+      "cards without images",
+      "feature cards with icons",
+      "team member cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/a/en/deals-corner"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-12T14:51:00.000Z"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-deals",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-03-12T14:51:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://all.accor.com/a/en/deals-corner.html",
+    "originPage": "Deals and promotions landing page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "deals-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "kicker + heading + description",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "promotional landing pages",
+      "deals and offers pages",
+      "campaign landing pages with full-width hero images"
+    ],
+    "notSuitableFor": [
+      "text-only hero sections",
+      "hero sections with CTA buttons",
+      "product detail pages"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/a/en/deals-corner"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-12T14:51:00.000Z"
+  }
+}

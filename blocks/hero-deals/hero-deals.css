@@ -1,0 +1,47 @@
+.hero-deals-container .hero-deals-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-deals {
+  position: relative;
+  padding: 40px 24px;
+  min-height: 300px;
+}
+
+.hero-deals h1,
+.hero-deals h2,
+.hero-deals h3,
+.hero-deals h4,
+.hero-deals h5,
+.hero-deals h6,
+.hero-deals p {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--background-color);
+}
+
+.hero-deals.no-image * {
+  color: var(--text-color);
+}
+
+.hero-deals picture {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+.hero-deals img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+@media (width >= 900px) {
+  .hero-deals {
+    padding: 40px 32px;
+  }
+}
