@@ -1,0 +1,47 @@
+{
+  "templates": [
+    {
+      "name": "deals-corner",
+      "urls": [
+        "https://all.accor.com/a/en/deals-corner.html"
+      ],
+      "description": "Deals and promotions landing page showcasing current offers and special rates",
+      "blocks": [
+        {
+          "name": "hero-deals",
+          "instances": [
+            ".ace-headingpagehero"
+          ]
+        },
+        {
+          "name": "cards-offers",
+          "instances": [
+            ".ace-callout-container"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": ".ace-headingpagehero",
+          "style": null,
+          "blocks": [
+            "hero-deals"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Offers Listing",
+          "selector": ".ace-callout-container",
+          "style": null,
+          "blocks": [
+            "cards-offers"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}
